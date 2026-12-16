@@ -2,7 +2,7 @@
 *.docx
 *.pdf
 # Autoriser le CV public
-!cv-leonel-yapi.pdf
+!cv-leonel-yapi-2027.pdf
 
 # Système
 .DS_Store
